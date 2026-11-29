@@ -51,7 +51,7 @@ jobs:
         shell: pwsh
         run: |
           $env:RUSTFLAGS = "-Zunstable-options -Cpanic=immediate-abort -C target-feature=+crt-static"
-          cargo build --release -Zbuild-std=std,panic_abort --target ${{ matrix.target }} --bin fluent-demo
+          cargo build --release "-Zbuild-std=std,panic_abort" --target ${{ matrix.target }} --bin fluent-demo
 
       - name: Package demo artifacts
         shell: pwsh
