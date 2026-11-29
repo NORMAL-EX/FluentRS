@@ -38,6 +38,9 @@ jobs:
 
       - name: Setup Rust toolchain
         uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: nightly-2026-11-28
+          components: rust-src
 
       - name: Rust cache
         uses: Swatinem/rust-cache@v2
