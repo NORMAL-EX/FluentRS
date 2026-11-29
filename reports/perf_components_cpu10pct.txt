@@ -1,0 +1,44 @@
+reference: full repaint            81.302 ms per full frame (1808x788 px)
+Button: idle (no input)            frames  30  painted   0  avg  0.008 ms  max  0.046 ms  area  -0.0% of window
+Button: hover each control         frames  72  painted  36  avg  9.610 ms  max 95.191 ms  area   1.0% of window
+Button: mouse move over empty area frames  30  painted   0  avg  0.008 ms  max  0.048 ms  area  -0.0% of window
+CheckBox: idle (no input)          frames  30  painted   0  avg  0.008 ms  max  0.037 ms  area  -0.0% of window
+CheckBox: hover each control       frames  72  painted  24  avg  8.283 ms  max 98.012 ms  area   1.5% of window
+CheckBox: mouse move over empty area frames  30  painted   0  avg  0.007 ms  max  0.008 ms  area  -0.0% of window
+TextBox: idle (no input)           frames  30  painted   1  avg  0.138 ms  max  3.908 ms  area   7.4% of window
+TextBox: hover each control        frames  60  painted   5  avg  3.255 ms  max 95.380 ms  area   4.3% of window
+TextBox: mouse move over empty area frames  30  painted   0  avg  0.008 ms  max  0.053 ms  area  -0.0% of window
+SettingsCard: idle (no input)      frames  30  painted   0  avg  0.024 ms  max  0.065 ms  area  -0.0% of window
+SettingsCard: hover each control   frames  72  painted  23  avg  8.389 ms  max 97.812 ms  area   5.2% of window
+SettingsCard: mouse move over empty area frames  30  painted   0  avg  3.127 ms  max 93.129 ms  area  -0.0% of window
+Expander: idle (no input)          frames  30  painted   0  avg  0.048 ms  max  0.178 ms  area  -0.0% of window
+Expander: hover each control       frames 132  painted  48  avg 12.157 ms  max 96.797 ms  area   6.9% of window
+Expander: mouse move over empty area frames  30  painted   0  avg  3.005 ms  max 89.164 ms  area  -0.0% of window
+ContentDialog: idle (no input)     frames  30  painted   0  avg  0.009 ms  max  0.054 ms  area  -0.0% of window
+ContentDialog: hover each control  frames  24  painted  14  avg 12.539 ms  max 92.076 ms  area   1.0% of window
+ContentDialog: mouse move over empty area frames  30  painted   0  avg  0.005 ms  max  0.005 ms  area  -0.0% of window
+ProgressRing: idle (no input)      frames  30  painted  30  avg 23.372 ms  max 96.591 ms  area   1.1% of window
+ProgressRing: hover each control   frames  96  painted  96  avg 28.125 ms  max 97.930 ms  area   1.4% of window
+ProgressRing: mouse move over empty area frames  30  painted  30  avg 19.888 ms  max 92.719 ms  area   1.1% of window
+InfoBar: idle (no input)           frames  30  painted   0  avg  0.053 ms  max  0.132 ms  area  -0.0% of window
+InfoBar: hover each control        frames 156  painted  49  avg  7.050 ms  max 96.830 ms  area   1.5% of window
+InfoBar: mouse move over empty area frames  30  painted   0  avg  0.051 ms  max  0.080 ms  area  -0.0% of window
+Settings: idle (no input)          frames  30  painted   0  avg  0.009 ms  max  0.044 ms  area  -0.0% of window
+Settings: hover each control       frames  12  painted   0  avg  0.008 ms  max  0.011 ms  area  -0.0% of window
+Settings: mouse move over empty area frames  30  painted   0  avg  0.008 ms  max  0.012 ms  area  -0.0% of window
+Expander: expand animation         frames  45  painted  21  avg 24.427 ms  max 100.186 ms  area  12.5% of window
+Expander: collapse animation       frames  45  painted  12  avg 13.264 ms  max 101.624 ms  area  13.1% of window
+SettingsExpander: expand animation frames  45  painted  21  avg 31.196 ms  max 101.810 ms  area  18.8% of window
+SettingsExpander: collapse animation frames  45  painted  12  avg  8.892 ms  max 96.476 ms  area  14.9% of window
+ProgressRing page: 1 s of animation frames  60  painted  60  avg 20.021 ms  max 95.592 ms  area   1.1% of window
+TextBox: caret blink (5 s)         frames  20  painted  11  avg  9.902 ms  max 91.326 ms  area   2.0% of window
+ContentDialog: show animation      frames  30  painted  16  avg 56.728 ms  max 199.856 ms  area  94.4% of window
+NavigationView expanded: pane open frames  26  painted  22  avg 30.599 ms  max 194.456 ms  area 100.0% of window
+NavigationView expanded: pane close frames  26  painted  22  avg 42.347 ms  max 99.134 ms  area 100.0% of window
+NavigationView expanded: idle      frames  40  painted   0  avg  0.007 ms  max  0.012 ms  area  -0.0% of window
+NavigationView compact: pane open  frames  26  painted  22  avg 19.178 ms  max 97.613 ms  area   5.9% of window
+NavigationView compact: pane close frames  26  painted  22  avg 15.372 ms  max 94.836 ms  area   5.4% of window
+NavigationView compact: idle       frames  40  painted   0  avg  0.006 ms  max  0.006 ms  area  -0.0% of window
+NavigationView minimal: pane open  frames  26  painted  22  avg 34.677 ms  max 97.438 ms  area  52.5% of window
+NavigationView minimal: pane close frames  26  painted  22  avg 15.599 ms  max 95.636 ms  area  21.9% of window
+NavigationView minimal: idle       frames  40  painted   0  avg  0.006 ms  max  0.006 ms  area  -0.0% of window

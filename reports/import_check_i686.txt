@@ -1,0 +1,67 @@
+== 静态导入表 ==
+kernel32.dll: 84 个函数
+ntdll.dll: 2 个函数
+非 kernel32 的静态导入: ['ntdll.dll']
+== 运行期加载的必需函数（sys.rs req 段）==
+  [必需] user32.dll!RegisterClassExW: windows5.0
+  [必需] user32.dll!CreateWindowExW: windows5.0
+  [必需] user32.dll!DefWindowProcW: windows5.0
+  [必需] user32.dll!GetMessageW: windows5.0
+  [必需] user32.dll!PeekMessageW: windows5.0
+  [必需] user32.dll!TranslateMessage: windows5.0
+  [必需] user32.dll!DispatchMessageW: windows5.0
+  [必需] user32.dll!PostQuitMessage: windows5.0
+  [必需] user32.dll!ShowWindow: windows5.0
+  [必需] user32.dll!BeginPaint: windows5.0
+  [必需] user32.dll!EndPaint: windows5.0
+  [必需] user32.dll!GetDC: windows5.0
+  [必需] user32.dll!ReleaseDC: windows5.0
+  [必需] user32.dll!InvalidateRect: windows5.0
+  [必需] user32.dll!SetCapture: windows5.0
+  [必需] user32.dll!ReleaseCapture: windows5.0
+  [必需] user32.dll!TrackMouseEvent: windows5.0
+  [必需] user32.dll!LoadCursorW: windows5.0
+  [必需] user32.dll!SetCursor: windows5.0
+  [必需] user32.dll!GetKeyState: windows5.0
+  [必需] user32.dll!SetTimer: windows5.0
+  [必需] user32.dll!GetCaretBlinkTime: windows5.0
+  [必需] user32.dll!SetWindowPos: windows5.0
+  [必需] user32.dll!AdjustWindowRectEx: windows5.0
+  [必需] user32.dll!OpenClipboard: windows5.0
+  [必需] user32.dll!CloseClipboard: windows5.0
+  [必需] user32.dll!EmptyClipboard: windows5.0
+  [必需] user32.dll!GetClipboardData: windows5.0
+  [必需] user32.dll!SetClipboardData: windows5.0
+  [必需] user32.dll!MonitorFromWindow: windows5.0
+  [必需] user32.dll!DestroyWindow: windows5.0
+  [必需] user32.dll!GetCursorPos: windows5.0
+  [必需] user32.dll!ClientToScreen: windows5.0
+  [必需] user32.dll!IsClipboardFormatAvailable: windows5.0
+  [必需] user32.dll!GetMonitorInfoW: windows5.0
+  [可选] user32.dll!UpdateLayeredWindow: windows5.0
+  [可选] user32.dll!SetProcessDpiAwarenessContext: windows10.0.15063 ← 高于 Win7
+  [可选] user32.dll!SetProcessDPIAware: windows6.0.6000
+  [可选] user32.dll!GetDpiForWindow: windows10.0.14393 ← 高于 Win7
+  [可选] user32.dll!AdjustWindowRectExForDpi: windows10.0.14393 ← 高于 Win7
+  [必需] gdi32.dll!StretchDIBits: windows5.0
+  [必需] gdi32.dll!GetDeviceCaps: windows5.0
+  [可选] gdi32.dll!CreateCompatibleDC: windows5.0
+  [可选] gdi32.dll!CreateDIBSection: windows5.0
+  [可选] gdi32.dll!SelectObject: windows5.0
+  [可选] gdi32.dll!DeleteObject: windows5.0
+  [可选] gdi32.dll!DeleteDC: windows5.0
+  [可选] dwmapi.dll!DwmIsCompositionEnabled: windows6.0.6000
+  [可选] dwmapi.dll!DwmSetWindowAttribute: windows6.0.6000
+  [可选] dwmapi.dll!DwmExtendFrameIntoClientArea: windows6.0.6000
+  [可选] dwmapi.dll!DwmFlush: windows6.0.6000
+  [可选] shcore.dll!SetProcessDpiAwareness: 未标注(早于元数据起点)
+  [可选] shcore.dll!GetDpiForMonitor: 未标注(早于元数据起点)
+  [必需] imm32.dll!ImmGetContext: windows5.1.2600
+  [必需] imm32.dll!ImmReleaseContext: windows5.1.2600
+  [必需] imm32.dll!ImmSetCompositionWindow: windows5.1.2600
+  [必需] imm32.dll!ImmSetCandidateWindow: windows5.1.2600
+  [必需] imm32.dll!ImmGetCompositionStringW: windows5.1.2600
+  [必需] ntdll.dll!RtlGetVersion: 未标注(早于元数据起点)
+  [必需] advapi32.dll!RegGetValueW: windows6.0.6000
+== 结论 ==
+高于 Win7 的必需/静态导入: 无

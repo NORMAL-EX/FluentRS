@@ -1,0 +1,20 @@
+[package]
+name = "fluent"
+version = "0.1.0"
+authors = ["dddffgg"]
+edition = "2021"
+license = "MIT"
+publish = false
+description = "WinUI 3 (Fluent 2) 视觉/动画复刻组件库 —— 垂直切片：Button / CheckBox / TextBox"
+
+[dependencies]
+tiny-skia = { version = "0.12", default-features = false, features = ["std", "simd"] }
+rustybuzz = "0.20"
+
+[[bin]]
+name = "fluent-demo"
+path = "src/bin/fluent-demo.rs"
+
+[[bin]]
+name = "fluent-headless"
+path = "src/bin/fluent-headless.rs"

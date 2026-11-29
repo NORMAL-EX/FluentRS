@@ -1,0 +1,4 @@
+# 钉死的 nightly（rustc 1.102.0-nightly c82ce1563 2026-11-27）；Win7 目标为 Tier 3，需 -Zbuild-std。
+[toolchain]
+channel = "nightly-2026-11-28"
+components = ["rust-src", "llvm-tools-preview"]

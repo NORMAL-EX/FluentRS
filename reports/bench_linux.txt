@@ -1,0 +1,6 @@
+bench light 100% 1205x525px: avg 4.02 ms  p95 5.40 ms  max 6.20 ms  (240 frames)
+bench light 150% 1808x788px: avg 7.57 ms  p95 10.61 ms  max 10.97 ms  (240 frames)
+bench light 200% 2410x1047px: avg 13.23 ms  p95 18.23 ms  max 21.74 ms  (240 frames)
+bench dark  100% 1205x525px: avg 3.86 ms  p95 5.48 ms  max 5.58 ms  (240 frames)
+bench dark  150% 1808x788px: avg 7.91 ms  p95 12.78 ms  max 13.61 ms  (240 frames)
+bench dark  200% 2410x1047px: avg 13.78 ms  p95 18.82 ms  max 23.37 ms  (240 frames)

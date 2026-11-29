@@ -1,0 +1,5 @@
+# Win7 目标：静态 CRT，避免依赖 vcruntime/ucrt DLL（Win7 SP1 / PE 无需额外运行库）。
+[target.x86_64-win7-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
+[target.i686-win7-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
